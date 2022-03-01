@@ -1,5 +1,3 @@
-# Verification systems
-
 There comes a point where your server needs a verification system setup. This could be because your server was prone to automatic users mass-messaging.
 We can do this by using the command `--reactrole`. This page, will teach you how to use reaction roles in **GoMod**.
 
